@@ -1,38 +1,67 @@
 <div align="center">
 
-<img src="./assets/banner.svg" width="100%" alt="Zaid Wissam (زيد وسام): Front-End Developer, UI/UX, AI and automation, creator of Binary Ink" />
+<img src="./assets/banner.svg" width="100%" alt="Terminal profile card: Zaid Wissam, Front-End Developer, University of Babylon, Iraq" />
 
-<br /><br />
+<br />
 
-<a href="https://www.linkedin.com/in/zaid-wessam-26986b398"><img src="./assets/linkedin.svg" height="46" alt="LinkedIn" /></a>
+<img src="./assets/typing.svg" width="100%" alt="Zaid Wissam, Front-End Developer. Arabic-first web, UI/UX, AI and automation. Creator of Binary Ink." />
+
+<br />
+
+<a href="https://www.linkedin.com/in/zaid-wessam-26986b398"><img src="./assets/linkedin.svg" height="44" alt="LinkedIn" /></a>
 &nbsp;
-<a href="https://www.instagram.com/xf_6.i"><img src="./assets/instagram.svg" height="46" alt="Instagram" /></a>
+<a href="https://www.instagram.com/xf_6.i"><img src="./assets/instagram.svg" height="44" alt="Instagram" /></a>
 
 </div>
 
-## About me
+---
 
-I'm **Zaid Wissam**, a second-year Software student at the College of Information Technology, **University of Babylon**, Iraq. I build digital services and solutions for the web, with a focus on front-end development and UI/UX.
+## Hi, I'm Zaid 👋
 
-- I design **Arabic-first, right-to-left interfaces**, from a book discovery site to point-of-sale systems.
-- I explore **AI and automation**, including n8n workflows and Telegram bots.
-- I run **Binary Ink**, a channel about programming and tech.
+Second-year Software student at the **University of Babylon**, building digital services and solutions from Iraq 🇮🇶.
+I care about web interfaces that feel natural in Arabic, not just translated into it.
+
+- 🎓 **Software student** at the College of Information Technology, University of Babylon.
+- 💻 **Front-end first:** React, Vite and Tailwind, with a focus on UI/UX and right-to-left design.
+- 🤖 **AI and automation:** n8n workflows, Telegram bots and the Claude API.
+- 🏛️ **Babylonian at heart:** Mesopotamian history keeps finding its way into my designs.
+- 🎙️ **Binary Ink:** my channel about programming and tech.
+- 💬 Talk to me about **Arabic interfaces, front-end or automation**.
 
 <div dir="rtl" align="right">
 
-### نبذة عني
-
-**زيد وسام علي**، طالب في المرحلة الثانية بقسم البرمجيات، كلية تكنولوجيا المعلومات، جامعة بابل. مطوّر خدمات وحلول رقمية، أركّز على الواجهات الأمامية وتطوير الويب وUI/UX، ومهتم بالذكاء الاصطناعي والأتمتة. أحب بناء واجهات عربية واضحة وسهلة الاستخدام، وأشارك ما أتعلمه في قناة **Binary Ink**.
+**زيد وسام علي**، طالب في المرحلة الثانية بقسم البرمجيات، كلية تكنولوجيا المعلومات، جامعة بابل. مطوّر خدمات وحلول رقمية، أركّز على الواجهات الأمامية وUI/UX، ومهتم بالذكاء الاصطناعي والأتمتة.
 
 </div>
 
-## Tech stack
+<br />
 
 <div align="center">
+
+## My stack
+
 <img src="./assets/tech.svg" width="100%" alt="HTML, CSS, JavaScript, React, Vite, Tailwind, Node.js, Java, Python, MongoDB, MySQL, Git, Figma" />
+
 </div>
 
-## Featured projects
+---
+
+<div align="center">
+
+## Signals
+
+<img src="https://raw.githubusercontent.com/timex515/timex515/output/radar.svg" width="49%" alt="Self-rated skill radar" />
+<img src="https://raw.githubusercontent.com/timex515/timex515/output/languages.svg" width="49%" alt="Most used languages in my public repositories" />
+
+</div>
+
+---
+
+<div align="center">
+
+## Things I built
+
+</div>
 
 <table>
 <tr>
@@ -81,8 +110,20 @@ Book discovery site with search in Arabic and English, using the Google Books AP
 </tr>
 </table>
 
-## Contributions
+---
 
 <div align="center">
+
+## Numbers
+
+<img src="https://raw.githubusercontent.com/timex515/timex515/output/stats.svg" width="100%" alt="GitHub numbers: public repositories, contributions, languages and live sites" />
+
+<br /><br />
+
 <img src="https://raw.githubusercontent.com/timex515/timex515/output/snake.svg" width="100%" alt="Animated snake eating my GitHub contribution graph" />
+
+<br />
+
+<sub><code>built in Babylon · Binary Ink</code></sub>
+
 </div>
