@@ -1,4 +1,4 @@
-name: Contribution snake
+name: Refresh profile cards
 
 on:
   schedule:
@@ -11,16 +11,23 @@ permissions:
   contents: write
 
 jobs:
-  snake:
+  refresh:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
+      - uses: actions/checkout@v4
+
+      - name: Draw the cards
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 scripts/cards.py "${{ github.repository_owner }}" dist
+
       - name: Draw the snake
         uses: Platane/snk/svg-only@v3
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            dist/snake.svg?color_snake=#D9A441&color_background=#0E1A3A&color_dots=#1D2C57,#2F5BB7,#4F7FE0,#8FB0F2,#F3E6C8
+            dist/snake.svg?color_snake=#E0A93B&color_dots=#2C2A6B,#3B62B8,#5AA9E6,#A5CDF2,#E6ECFF
 
       - name: Publish to the output branch
         env:
@@ -30,6 +37,6 @@ jobs:
           git init -q -b output
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add snake.svg
-          git commit -qm "Update contribution snake"
+          git add ./*.svg
+          git commit -qm "Refresh profile cards"
           git push -qf "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" output
