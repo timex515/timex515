@@ -1,0 +1,12 @@
+{
+  "comment": "Self-rated, 1 to 5. Edit the numbers and the workflow redraws the radar.",
+  "skills": {
+    "HTML & CSS": 4,
+    "UI/UX": 3,
+    "React": 3,
+    "JavaScript": 3,
+    "Java": 3,
+    "Databases": 3,
+    "Automation": 4
+  }
+}
