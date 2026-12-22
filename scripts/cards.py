@@ -18,7 +18,6 @@ STYLE = (
     ".up{animation:up .7s both}@keyframes up{from{opacity:0;transform:translateY(8px)}}"
     ".gw{animation:gw 1.2s both}@keyframes gw{from{transform:scaleX(0)}}"
     ".br{animation:br 4s ease-in-out infinite}@keyframes br{50%{opacity:.55}}"
-    "@media (prefers-reduced-motion:reduce){*{animation:none!important}}"
 )
 QUERY = """
 query($login: String!) {
