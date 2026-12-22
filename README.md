@@ -1,10 +1,10 @@
 <div align="center">
 
-<img src="./assets/banner.svg" width="100%" alt="Terminal profile card: Zaid Wissam, Front-End Developer, University of Babylon, Iraq" />
+<img src="./assets/banner.svg?v=2" width="100%" alt="Terminal profile card: Zaid Wissam, Front-End Developer, University of Babylon, Iraq" />
 
 <br />
 
-<img src="./assets/typing.svg" width="100%" alt="Zaid Wissam, Front-End Developer. Arabic-first web, UI/UX, AI and automation. Creator of Binary Ink." />
+<img src="./assets/typing.svg?v=2" width="100%" alt="Zaid Wissam, Front-End Developer. Arabic-first web, UI/UX, AI and automation. Creator of Binary Ink." />
 
 <br />
 
@@ -40,7 +40,7 @@ I care about web interfaces that feel natural in Arabic, not just translated int
 
 ## My stack
 
-<img src="./assets/tech.svg" width="100%" alt="HTML, CSS, JavaScript, React, Vite, Tailwind, Node.js, Java, Python, MongoDB, MySQL, Git, Figma" />
+<img src="./assets/tech.svg?v=2" width="100%" alt="HTML, CSS, JavaScript, React, Vite, Tailwind, Node.js, Java, Python, MongoDB, MySQL, Git, Figma" />
 
 </div>
 
